@@ -1,0 +1,118 @@
+PROJECT: End-to-End CI/CD Pipeline with Jenkins, SonarQube, Trivy, Docker, GitOps, ArgoCD and Kubernetes
+
+Project Objective:
+The objective of the project was to automate the complete software delivery lifecycle from source code commit to deployment on Kubernetes using CI/CD and GitOps principles.
+
+Tools Used:
+
+* GitHub
+* Jenkins
+* Maven
+* SonarQube
+* Docker
+* Trivy
+* Docker Hub
+* ArgoCD
+* Kubernetes (EKS)
+* GitOps Repository
+
+Architecture Flow:
+
+Developer
+↓
+GitHub (Application Code Repository)
+↓
+Jenkins Pipeline
+↓
+Maven Build & Unit Testing
+↓
+SonarQube Code Quality Analysis
+↓
+Artifact Packaging (WAR/JAR)
+↓
+Docker Image Build
+↓
+Trivy Security Scan
+↓
+Docker Hub Push
+↓
+Update GitOps Repository
+↓
+ArgoCD Detects Changes
+↓
+Kubernetes Deployment (EKS)
+
+Implementation Details:
+
+1. Source Code Management
+
+* Application source code was stored in GitHub.
+* Jenkins was configured to pull the latest code from the repository.
+
+2. Build and Unit Testing
+
+* Maven was used to compile the application and execute unit tests.
+* Build failures immediately stopped the pipeline.
+
+3. Static Code Analysis
+
+* SonarQube was integrated into Jenkins.
+* Code quality, bugs, vulnerabilities, code smells and coverage metrics were analyzed before deployment.
+
+4. Artifact Creation
+
+* Maven packaged the application into a deployable WAR artifact.
+
+5. Docker Image Creation
+
+* Docker image was built using a multi-stage Dockerfile.
+* Image was tagged using Jenkins BUILD_NUMBER for versioning.
+
+6. Container Security Scanning
+
+* Trivy was integrated into the pipeline.
+* Critical vulnerabilities were scanned before pushing the image.
+* Pipeline was configured to fail if critical vulnerabilities were found.
+
+7. Docker Hub Integration
+
+* Secure credentials were stored in Jenkins Credentials Manager.
+* Successfully scanned images were pushed to Docker Hub.
+
+8. GitOps Implementation
+
+* Separate GitOps repository was maintained for Kubernetes manifests.
+* Jenkins automatically updated the image tag in deployment.yaml using sed command.
+* Updated manifest was committed and pushed back to GitHub.
+
+9. Continuous Deployment using ArgoCD
+
+* ArgoCD continuously monitored the GitOps repository.
+* Whenever Jenkins updated the deployment manifest, ArgoCD detected the change automatically.
+* ArgoCD synchronized the Kubernetes cluster with the desired state stored in Git.
+
+10. Kubernetes Deployment
+
+* Application was deployed on Kubernetes using Deployment and Service manifests.
+* Rolling updates were performed automatically whenever a new image version was available.
+
+Key Benefits:
+
+* Fully automated CI/CD pipeline.
+* Security scanning integrated before deployment.
+* GitOps-based deployment strategy.
+* Automatic Kubernetes synchronization through ArgoCD.
+* Version-controlled infrastructure and deployments.
+* Reduced manual intervention and deployment errors.
+
+My Responsibilities:
+
+* Configured Jenkins CI/CD pipeline.
+* Integrated SonarQube for code quality analysis.
+* Implemented Docker image creation and versioning.
+* Configured Trivy security scanning.
+* Managed Docker Hub integration.
+* Created and maintained GitOps repository.
+* Installed and configured ArgoCD.
+* Deployed application to Kubernetes cluster.
+* Troubleshot build, deployment and infrastructure issues.
