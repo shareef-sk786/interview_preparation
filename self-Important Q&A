@@ -1,0 +1,474 @@
+Round 1: Tell me about yourself (Most Important)
+Q1. Tell me about yourself.
+Sample Answer
+
+
+AWS Interview Questions
+Q2. Explain your AWS Architecture.
+
+Answer:
+
+"My architecture starts with Route53 for DNS management. Requests go through an Application Load Balancer, which distributes traffic to EC2 instances or Kubernetes pods running inside Amazon EKS. Application logs and metrics are monitored using CloudWatch. Docker images are stored in Amazon ECR. Infrastructure is provisioned using Terraform."
+
+Q3. Difference between Security Group and NACL?
+Security Group	NACL
+Instance Level	Subnet Level
+Stateful	Stateless
+Allow Rules Only	Allow & Deny
+Default allows outbound	Default denies all
+Q4. Difference between EBS and EFS?
+
+Answer:
+
+EBS is block storage attached to one EC2 instance in one Availability Zone.
+
+EFS is shared file storage that can be mounted to multiple EC2 instances across multiple Availability Zones.
+
+Q5. How do you secure AWS infrastructure?
+
+Answer
+
+IAM Roles
+Least Privilege Access
+MFA
+Security Groups
+NACLs
+AWS WAF
+CloudTrail
+CloudWatch Logs
+KMS Encryption
+Linux Questions
+Q6. Top command is showing 100% CPU. What will you do?
+
+Answer
+
+top
+ps -ef
+kill PID
+journalctl
+Check logs
+Restart service if required
+Q7. Difference between Soft Link and Hard Link?
+
+Answer
+
+Soft Link
+
+Shortcut
+Different filesystem allowed
+Broken if source deleted
+
+Hard Link
+
+Same inode
+Same filesystem only
+Works even if original deleted
+Git Questions
+Q8. Explain Git Workflow.
+
+Answer
+
+Clone
+
+↓
+
+Create Branch
+
+↓
+
+Commit
+
+↓
+
+Push
+
+↓
+
+Pull Request
+
+↓
+
+Merge
+
+↓
+
+Deploy
+
+Q9. Difference between Merge and Rebase?
+
+Merge preserves history.
+
+Rebase creates linear history.
+
+Jenkins Questions
+Q10. Explain your Jenkins Pipeline.
+
+Answer
+
+Developer Pushes Code
+
+↓
+
+GitHub Webhook triggers Jenkins
+
+↓
+
+Checkout Code
+
+↓
+
+Maven Build
+
+↓
+
+SonarQube Scan
+
+↓
+
+Trivy Scan
+
+↓
+
+Docker Build
+
+↓
+
+Docker Push (ECR)
+
+↓
+
+Deploy to Kubernetes
+
+Q11. What are Jenkins Agents?
+
+Answer
+
+Master controls builds.
+
+Agents execute build jobs.
+
+Q12. Difference between Poll SCM and Webhook?
+
+Poll SCM
+
+Jenkins checks repository every few minutes.
+
+Webhook
+
+GitHub immediately notifies Jenkins after every commit.
+
+Webhook is preferred.
+
+Docker Questions
+Q13. Difference between Docker Image and Container?
+
+Image
+
+Blueprint
+
+Container
+
+Running Instance
+
+Q14. Explain Docker Lifecycle.
+
+Dockerfile
+
+↓
+
+Docker Build
+
+↓
+
+Docker Image
+
+↓
+
+Docker Run
+
+↓
+
+Container
+
+↓
+
+Docker Stop
+
+↓
+
+Docker Remove
+
+Q15. Difference between CMD and ENTRYPOINT?
+
+CMD
+
+Default command
+
+ENTRYPOINT
+
+Always executes
+
+Kubernetes Questions
+Q16. Explain Kubernetes Architecture.
+
+Master Components
+
+API Server
+Scheduler
+Controller Manager
+ETCD
+
+Worker Components
+
+Kubelet
+Kube Proxy
+Container Runtime
+Q17. Difference between Deployment and StatefulSet?
+
+Deployment
+
+Stateless Applications
+
+StatefulSet
+
+Stateful Applications
+
+Q18. Difference between ClusterIP, NodePort and LoadBalancer?
+
+ClusterIP
+
+Internal communication
+
+NodePort
+
+External using NodeIP
+
+LoadBalancer
+
+Cloud Load Balancer
+
+Q19. Pod is in CrashLoopBackOff. How will you troubleshoot?
+
+Answer
+
+kubectl get pods
+
+kubectl describe pod
+
+kubectl logs
+
+kubectl exec
+
+Check Events
+
+Fix issue
+
+Redeploy
+
+Q20. One Pod is not starting. What do you check?
+Describe Pod
+Events
+Image
+Resources
+ConfigMap
+Secret
+PVC
+Logs
+Terraform Questions
+Q21. Explain Terraform Workflow.
+
+terraform init
+
+↓
+
+terraform validate
+
+↓
+
+terraform plan
+
+↓
+
+terraform apply
+
+↓
+
+terraform destroy
+
+Q22. What is Terraform State?
+
+Answer
+
+Terraform state stores information about created infrastructure.
+
+It maps Terraform configuration with real AWS resources.
+
+Q23. What are Terraform Modules?
+
+Reusable Terraform code.
+
+Avoid duplication.
+
+Ansible Questions
+Q24. Explain Ansible Architecture.
+
+Control Node
+
+↓
+
+SSH
+
+↓
+
+Managed Nodes
+
+↓
+
+Inventory
+
+↓
+
+Playbook
+
+↓
+
+Roles
+
+Q25. Difference between Playbook and Role?
+
+Playbook
+
+Complete automation file.
+
+Role
+
+Reusable automation component.
+
+Argo CD Questions
+Q26. What is GitOps?
+
+Answer
+
+Git becomes the single source of truth.
+
+Whenever YAML changes in Git,
+
+Argo CD automatically synchronizes Kubernetes.
+
+Q27. Difference between Jenkins and Argo CD?
+
+Jenkins
+
+CI Tool
+
+Argo CD
+
+CD Tool
+
+Monitoring Questions
+Q28. Difference between Prometheus and Grafana?
+
+Prometheus
+
+Collects Metrics
+
+Grafana
+
+Displays Metrics
+
+Q29. Why CloudWatch?
+Metrics
+Logs
+Alarms
+Monitoring
+Dashboards
+DevSecOps Questions
+Q30. Why SonarQube?
+
+Checks
+
+Bugs
+Code Smells
+Vulnerabilities
+Code Coverage
+Q31. Why Trivy?
+
+Scans
+
+Docker Images
+
+Operating System Packages
+
+Libraries
+
+Security Vulnerabilities
+
+Scenario Questions
+Q32. Production website is down. What will you do?
+Check CloudWatch
+Check Load Balancer
+Check EC2/EKS
+Check Pods
+Check Logs
+Rollback if required
+Inform stakeholders
+RCA
+Q33. Jenkins pipeline failed after Docker build.
+
+Answer
+
+Check Jenkins Console Logs
+Verify Dockerfile
+Check Docker Daemon
+Verify Credentials
+Check Disk Space
+Retry
+Q34. Kubernetes deployment failed.
+
+Answer
+
+kubectl describe deployment
+kubectl get pods
+kubectl logs
+kubectl describe pod
+Check ImagePullSecret
+Check YAML
+Project Questions (Very Important)
+Q35. Explain your IPPBX+HA project.
+
+Prepare to explain:
+
+Business requirement
+AWS Architecture
+CI/CD Pipeline
+Docker workflow
+Kubernetes deployment
+Terraform
+Ansible
+Monitoring
+Production Support
+
+These topics are directly reflected in your project responsibilities.
+
+HR Questions
+Q36. Why do you want to change your company?
+
+"I've gained solid hands-on experience in AWS and DevOps over the past three years. I'm now looking for an opportunity where I can work on larger-scale cloud environments, learn advanced DevOps practices, and contribute to more challenging projects while continuing my professional growth."
+
+What to Expect
+
+For a 3-year AWS DevOps Engineer, interviewers commonly focus on:
+
+AWS (EC2, VPC, IAM, EKS, S3, ELB)
+Linux administration
+Git and branching strategies
+Jenkins pipelines
+Docker
+Kubernetes (especially troubleshooting and architecture)
+Terraform
+Ansible
+Monitoring tools
+Real-time production scenarios
+CI/CD and DevSecOps practices
+
+If you prepare these topics well, you'll be ready for most AWS DevOps interviews for the 3-year experience level.
