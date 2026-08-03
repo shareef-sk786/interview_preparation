@@ -1,5 +1,5 @@
 Round 1: Tell me about yourself (Most Important)
-Q1. Tell me about yourself.
+𝐐𝟏. 𝐓𝐞𝐥𝐥 𝐦𝐞 𝐚𝐛𝐨𝐮𝐭 𝐲𝐨𝐮𝐫𝐬𝐞𝐥𝐟.
 Self-Introduction:
 ==================
  Hi, I’m Nagoor Shareef SK, and I have around 3 years of experience in the IT industry with a core focus on DevOps engineering. My experience includs implementing CI/CD pipelines, 
@@ -56,8 +56,7 @@ Roles and Responsibilities:
 
 
 AWS Interview Questions
-Q2. Explain your AWS Architecture.
-
+𝐐𝟐. 𝐄𝐱𝐩𝐥𝐚𝐢𝐧 𝐲𝐨𝐮𝐫 𝐀𝐖𝐒 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞?
 Answer:
 
 "My architecture starts with Route53 for DNS management. Requests go through an Application Load Balancer, which distributes traffic to EC2 instances or Kubernetes pods running inside Amazon EKS. Application logs and metrics are monitored using CloudWatch. Docker images are stored in Amazon ECR. Infrastructure is provisioned using Terraform."
@@ -126,36 +125,84 @@ Your diagram shows Trivy twice, which is actually good to explain:
 
 That demonstrates that you understand security at multiple stages of the CI/CD pipeline, rather than simply saying “we used Trivy.”
 
-Q3. Difference between Security Group and NACL?
-Security Group	NACL
-Instance Level	Subnet Level
-Stateful	Stateless
-Allow Rules Only	Allow & Deny
-Default allows outbound	Default denies all
-Q4. Difference between EBS and EFS?
+𝐐𝟑. 𝐃𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐒𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐆𝐫𝐨𝐮𝐩 𝐚𝐧𝐝 𝐍𝐀𝐂𝐋?
+Answer:
 
+Security Group and NACL (Network Access Control List) are both security features in AWS used to control network traffic, but they work at different levels.
+ ----------------------------------------------------------------   ------------------------------------------------------------------
+| Security Group                                                  | NACL                                                               |
+| --------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Works at **EC2 instance/network interface level**               | Works at **subnet level**                                          |
+| **Stateful** firewall (return traffic is automatically allowed) | **Stateless** firewall (return traffic must be explicitly allowed) |
+| Supports only **allow rules**                                   | Supports both **allow and deny rules**                             |
+| All rules are evaluated together                                | Rules are evaluated in order (lowest rule number first)            |
+| Used for fine-grained security control                          | Used for additional subnet-level security                          |
+
+𝐐𝟒. 𝐃𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐄𝐁𝐒 𝐚𝐧𝐝 𝐄𝐅𝐒?
 Answer:
 
 EBS is block storage attached to one EC2 instance in one Availability Zone.
 
 EFS is shared file storage that can be mounted to multiple EC2 instances across multiple Availability Zones.
+EBS (Elastic Block Store) and EFS (Elastic File System) are AWS storage services, but they are used for different purposes.
+  ---------------------------------------------------------------------------------------   ---------------------------------------------------------------------------------
+| EBS                                                                                     | EFS                                                                               |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Provides **block storage** for EC2 instances                                            | Provides **file storage** that can be shared across multiple EC2 instances        |
+| Usually attached to **one EC2 instance at a time** (except specific multi-attach cases) | Can be mounted by **multiple EC2 instances simultaneously**                       |
+| Works like a **hard disk** attached to a server                                         | Works like a **shared network file system**                                       |
+| Data is stored within a single Availability Zone (for most volume types)                | Designed for multi-AZ availability                                                |
+| Best for databases, boot volumes, and applications requiring low-latency storage        | Best for shared files, content management, and applications needing shared access |
 
-Q5. How do you secure AWS infrastructure?
 
+𝐐𝟓. 𝐇𝐨𝐰 𝐝𝐨 𝐲𝐨𝐮 𝐬𝐞𝐜𝐮𝐫𝐞 𝐀𝐖𝐒 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞?
 Answer
 
-IAM Roles
-Least Privilege Access
-MFA
-Security Groups
-NACLs
-AWS WAF
-CloudTrail
-CloudWatch Logs
-KMS Encryption
-Linux Questions
-Q6. Top command is showing 100% CPU. What will you do?
+"To secure AWS infrastructure, I follow a **defense-in-depth approach** by applying multiple layers of security."
 
+**Key points:**
+
+1. **Identity and Access Management (IAM)**
+
+   * Use IAM roles and policies with **least privilege access**.
+   * Enable **MFA** for users, especially the root account.
+   * Avoid using root credentials for daily tasks.
+
+2. **Network Security**
+
+   * Use **VPC**, private subnets, Security Groups, and NACLs to control traffic.
+   * Use VPN or AWS Direct Connect for secure connectivity.
+   * Keep sensitive resources in private subnets.
+
+3. **Data Protection**
+
+   * Encrypt data at rest using **AWS KMS**.
+   * Enable encryption for services like EBS, S3, and RDS.
+   * Use SSL/TLS for data in transit.
+
+4. **Monitoring and Auditing**
+
+   * Use **AWS CloudTrail** to track API activity.
+   * Use **CloudWatch** for monitoring and alerts.
+   * Enable AWS Config for compliance checks.
+
+5. **Backup and Recovery**
+
+   * Configure automated backups and snapshots.
+   * Use versioning and lifecycle policies for S3 data protection.
+
+6. **Security Best Practices**
+
+   * Regularly patch EC2 instances.
+   * Scan for vulnerabilities.
+   * Follow the AWS Well-Architected Security Pillar guidelines.
+
+**Short interview answer:**
+
+"I secure AWS infrastructure by implementing IAM least privilege access, enabling MFA, securing networks using VPC, Security Groups, and NACLs, encrypting data using KMS, monitoring activities with CloudTrail and CloudWatch, and maintaining regular backups. I follow a defense-in-depth approach to protect AWS resources."
+
+
+𝐐𝟔. 𝐓𝐨𝐩 𝐜𝐨𝐦𝐦𝐚𝐧𝐝 𝐢𝐬 𝐬𝐡𝐨𝐰𝐢𝐧𝐠 𝟏𝟎𝟎% 𝐂𝐏𝐔. 𝐖𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐲𝐨𝐮 𝐝𝐨?
 Answer
 
 top
