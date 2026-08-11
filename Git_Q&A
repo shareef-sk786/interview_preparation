@@ -1,13 +1,13 @@
 
 
-Q. Git vs GitHub
+1.Q. Git vs GitHub
 Git is a version control tool that tracks changes in your code.
 It enables multiple developers to collaborate on the same codebase efficiently.
 
 GitHub (along with GitLab, Bitbucket, and Azure Repos) is a platform that hosts Git repositories remotely and adds collaboration features like pull requests, issues, and code reviews.
 
 =========================================================================================
-Q: What is the difference between Distributed Version Control System (DVCS)
+2.Q: What is the difference between Distributed Version Control System (DVCS)
    and Centralized Version Control System (CVCS)?
 
 A:
@@ -48,7 +48,7 @@ DVCS (like Git) is more flexible, faster, and widely used in modern software dev
 
 =============================================================================================
 
-Q: What are the basic Git commands you use frequently or on a daily basis?
+3.Q: What are the basic Git commands you use frequently or on a daily basis?
 
 A:
 
@@ -64,7 +64,7 @@ A:
 
 =============================================================================================
 
-Q: What is the difference between Git Clone and Fork?
+4.Q: What is the difference between Git Clone and Fork?
 
 A:
 
@@ -79,7 +79,7 @@ Fork is useful when you want to contribute to the original repository. Fork crea
 
 =============================================================================================
 
-Q Can I use both SSH and HTTPS for Git?
+5.Q Can I use both SSH and HTTPS for Git?
 
 git clone https://github.com/devopstraininghub/b17projectrepo.git
 
@@ -99,7 +99,7 @@ Example of adding multiple remotes:
 
 =============================================================================================
 
-Q: How can I migrate code from one Git repository to another?
+6.Q: How can I migrate code from one Git repository to another?
 
 git clone https://github.com/devopstraininghub/b17projectrepo.git
 cd b17projectrepo.git
@@ -123,7 +123,7 @@ A:
    This process migrates the complete codebase along with the commit history to the new repository.
 
 =============================================================================================
-What is the difference between Git Pull and Git Fetch?
+7.Q: What is the difference between Git Pull and Git Fetch?
 
 A:
 Git Fetch:
@@ -136,7 +136,7 @@ Git Pull is a combination of Git Fetch + Git Merge. It fetches the changes from 
 Git Pull  --- Git Fetch + Git Merge orign
 ===============================================================================================
 
-Q: What is the difference between git clone and git pull?
+8.Q: What is the difference between git clone and git pull?
 
 A:
 git clone is used to create a local copy of a remote repository for the first time.
@@ -151,7 +151,7 @@ Summary:
 
 
 ===============================================================================================
-GIT MERGE VS REBASE 
+9.Q: GIT MERGE VS REBASE 
 
      Combines two branches together.
      Creates a new merge commit to join the histories.
@@ -172,7 +172,7 @@ The MAIN GOLDEN RULE of rabase is "NEVER REBASE A PUBLIC REPO USED BY MULTIPLE P
 
 ===============================================================================================
 
-Q. Git Merge vs Git Rebase?
+10.Q. Git Merge vs Git Rebase?
 Both achieve the same goal of merging the changes from one branch to another branch. But Git Merge will not alter the commit history. But Git Rebase will alter the commit history. Git Rebase is used to make the commit history linear. But if you perform too many rebases, it will create a lot of conflicts which will make the commit history complex.
 
 =======================================================================
@@ -196,7 +196,7 @@ For files larger than 100 MB, GitHub requires the use of Git LFS (Large File Sto
 
 =============================================================
 
-Q: How can we work with large files in Git? What is Git LFS?
+11.Q: How can we work with large files in Git? What is Git LFS?
 
 A:
 Most Git hosting platforms such as GitHub, GitLab, Bitbucket, and Azure Repos have a maximum file size limit of 100 MB per file. To handle files larger than this limit, we use Git LFS (Large File Storage).
@@ -224,7 +224,7 @@ Steps to use Git LFS:
 Using Git LFS ensures large files are managed efficiently without exceeding repository size limits.
 
 ===============================================================
-Q: What is Git Stash ?
+12.Q: What is Git Stash ?
 
 A:
 Git Stash is used to temporarily save changes in your working directory without committing them.
@@ -251,7 +251,7 @@ Commonly used Git Stash commands:
 =============================================================== 
 
 
-Q: What is Git Cherry-Pick?
+13.Q: What is Git Cherry-Pick?
 
 A:
 Git Cherry-Pick is used to apply the changes from a specific commit to the current branch.
@@ -261,7 +261,7 @@ Command:
 git cherry-pick <commit-hash>
 
 =============================================================== 
-Q: What is the use of git log --oneline OTHER FILERATION COMMANDS ?
+14.Q: What is the use of git log --oneline OTHER FILERATION COMMANDS ?
 
 A:
 The git log --oneline command displays the commit history in a compact, one-line format.
@@ -276,7 +276,7 @@ git log --since="YYYY-MM-DD"  or git log --since="December 6 2025"
 
 =============================================================== 
 
-Q: What is Git Reset? Explain Hard, Soft, and Mixed reset.
+15.Q: What is Git Reset? Explain Hard, Soft, and Mixed reset.
 
 A:
 Git Reset is used to move the current branch (HEAD) to a specific commit.
@@ -309,7 +309,7 @@ git reset --mixed HEAD~5
 =============================================================== 
 
 
-Q: What is Git Revert?
+16.Q: What is Git Revert?
 
 A:
 Git Revert is used to undo the changes introduced by a specific commit without deleting the commit history.
@@ -330,7 +330,7 @@ For personal or private repositories, git reset can be used if rewriting history
 
 ===========================================================================
 
-Q: What is the difference between Git Reset and Git Revert?
+17.Q: What is the difference between Git Reset and Git Revert?
 
 A:
 Git Reset moves the HEAD and branch pointer to a previous commit.
@@ -368,7 +368,7 @@ git rename -m <old-branch-name> <new-branch-name>
 
 ===========================================================================
 
-Q: How can you delete a specific commit in Git from git commit history?
+18.Q: How can you delete a specific commit in Git from git commit history?
 
 A:
 You can delete a specific commit using interactive rebase.
@@ -394,7 +394,7 @@ Use this method mainly for personal or private repositories.
 
 =========================================================================================
 
-Q: What is Git Squash?
+19.Q: What is Git Squash?
 
 A:
 Git Squash is used to combine multiple commits into a single commit.
@@ -420,7 +420,7 @@ Git Squash rewrites commit history, so it should be used mainly on personal bran
 
 q. Git Tag?
 
-Q: What is Git Tag and its real-time usage?
+20.Q: What is Git Tag and its real-time usage?
 
 A:
 Git Tag is used to mark a specific commit in the repository with a meaningful name.
@@ -456,7 +456,7 @@ Real-Time Usage:
 
 
 =========================================================================================
-Q. How PR works in GitHub and use branching policies?
+21.Q. How PR works in GitHub and use branching policies?
 
 
 Brancing Policies:
@@ -467,14 +467,14 @@ Brancing Policies:
 5. Required Pull Request Reviews.
 
 =========================================================================================
-Q. What are verified commits in GitHub?
+22.Q. What are verified commits in GitHub?
 
 
 GitHub will verify GPG, SSH, or S/MIME signatures so other people will know that your commits come from a trusted source. GitHub will automatically sign commits you make using the GitHub web interface.
 
 =========================================================================================
 
-Q: What is Git Submodule?
+23.Q: What is Git Submodule?
 
 A:
 Git Submodule allows you to include one Git repository inside another Git repository.
@@ -507,7 +507,7 @@ as a submodule.
 
 =========================================================================================
 
-Q: What is the difference between Monorepo and Multirepo?
+24.Q: What is the difference between Monorepo and Multirepo?
 
 A:
 Monorepo:
@@ -555,7 +555,7 @@ Summary:
 Q. Braching Strategies in Git?
 https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy
 
-Q: What are the branching strategies in Git?
+25.Q: What are the branching strategies in Git?
 
 A:
 Branching strategies define how branches are used and managed in a Git repository
@@ -619,7 +619,7 @@ The latest Release branch is merged into the Production branch.
 Q: Which branching strategy is followed by open-source projects like Kubernetes or Jenkins?
    Which branching strategy do most enterprise production projects follow?
    
-Q. what is the branching strategy in your current project ?   
+26.Q. what is the branching strategy in your current project ?   
 
 A:
 Most large open-source projects such as Kubernetes and Jenkins follow a
@@ -663,7 +663,7 @@ Summary:
 
 
 ===============================================================================================
-Q: What is a Git bare repository and its real-time use case?
+27.Q: What is a Git bare repository and its real-time use case?
 
 A:
 A Git bare repository is a repository that does not have a working directory.
@@ -691,13 +691,13 @@ Examples:
 
 ===================================================================
 
-Q. What is Git Hooks?
+28.Q. What is Git Hooks?
 Git hooks are scripts that Git executes before or after events such as: commit, push, and receive. Git hooks are a built-in feature - no need to download anything. Git hooks are run locally.
 
 
 ===================================================================
 
-Q. How do you deal with merge conflicts in Git?
+29.Q. How do you deal with merge conflicts in Git?
 When you have a merge conflict, Git will mark the conflicted area in the file. You need to resolve the conflict manually. You can use git status to check the conflicted files. You can use git diff to check the changes in the conflicted files. You can use git add <file> to stage the changes. You can use git commit to commit the changes.
 
 
