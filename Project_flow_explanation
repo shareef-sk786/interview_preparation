@@ -22,3 +22,41 @@ and Grafana to observe cluster and application metrics.
 
 Overall, this architecture helps us automate software delivery, improve deployment consistency, introduce security checks into the pipeline, 
 and monitor application health across the environment.
+
+
+Explain the architecture layer by layer:
+========================================
+Layer 1 — Infrastructure provisioning
+Tool: Terraform
+Terraform provisions the AWS infrastructure required by the application, including networking and compute resources. This makes infrastructure
+provisioning repeatable and easier to manage through code.
+
+Layer 2 — Continuous integration
+Tools: GitHub, Jenkins, code quality analysis, dependency check, file scan
+Developers push code to GitHub. Jenkins executes the configured pipeline, validates the code, and runs the quality and dependency checks before 
+building the container image.
+
+Layer 3 — Containerization and image security
+Tools: Docker, Amazon ECR, Trivy
+Jenkins builds the Docker image and pushes it to a private ECR repository. Trivy scans the image for known vulnerabilities. The pipeline 
+should be configured to stop promotion when a scan violates the project's security policy.
+
+Layer 4 — GitOps continuous deployment
+Tools: GitHub, Argo CD
+After the image is published, the deployment file is updated with the intended image version. Argo CD detects the Git change and synchronizes 
+the Kubernetes resources with the desired state defined in the repository.
+
+Layer 5 — Application hosting
+Tools: Amazon EKS, Kubernetes Deployments, Pods, Services
+The diagram separates the application into frontend, backend, and database tiers. Pods run the application components, while Services provide 
+stable network endpoints for communication between the relevant components.
+
+Layer 6 — External access and traffic routing
+Tools: Application Load Balancer, GoDaddy domain provider
+The ALB provides external application access and routes incoming requests to the configured application endpoints. 
+GoDaddy is shown as the domain provider.The actual DNS record must point to the appropriate AWS endpoint.
+
+Layer 7 — Monitoring and secrets
+Tools: Prometheus, Grafana, ECR Secrets, DB Secrets
+In our project, we use Prometheus to collect metrics such as pod health, CPU and memory utilization, and Kubernetes resource usage. 
+Grafana provides dashboards to visualize these metrics and helps us identify performance issues, resource bottlenecks, and unhealthy workloads.
