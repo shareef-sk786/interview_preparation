@@ -1,18 +1,153 @@
 1. Self Introduction
 Hello, my name is Nagoor shareef shaik. I have been working at Dialtronics Systems Private Limited for the last 4 years as a DevOps Engineer.
-
 During this time, I have dedicated myself to optimizing and automating the software deployment process using AWS cloud services and open-source DevOps tools.
-
 Over the past 4 years, I have had the opportunity to work on various projects where I showcased my skills in managing and configuring infrastructure using DevOps tools and AWS cloud services.
-
 I have successfully implemented CI/CD pipelines using Jenkins, where I integrated Git, SonarQube, Maven, Nexus, Docker, and Kubernetes.
-
 I also have experience in containerizing applications using Docker and managing multiple containers using Kubernetes orchestration.
-
 Apart from that, I have hands-on experience with Ansible and Terraform for configuration management and cloud automation.
-
 I have worked with several AWS services such as EC2, S3, IAM, RDS, VPC, EKS, and others.
-
 Additionally, I have experience in shell scripting and Python scripting for automating tasks in a Linux environment.
-
 I have monitored resources in AWS using Prometheus, Grafana, and CloudWatch.
+
+
+2. Are you currently looking for a job change?
+Yes, I am currently exploring new opportunities that can provide better career growth, exposure to advanced technologies, and more challenging responsibilities.
+
+
+3. Total and Relevant Experience
+I have around 4 years of total IT experience. Out of this, 4 years are specifically in DevOps and Cloud technologies, where I have worked on CI/CD automation, infrastructure provisioning, and container orchestration.
+
+4. Experience with Tools and Technologies
+I have hands-on experience with the following tools:
+- AWS: Worked with services like EC2, S3, IAM, RDS, VPC, and EKS for deploying and managing cloud infrastructure.
+- Git: Used for version control, branch management, and collaboration across teams.
+- Jenkins: Built and maintained CI/CD pipelines for automated build and deployment.
+- Kubernetes: Managed deployments, scaling, and orchestration of containerized applications.
+- Docker: Used for containerizing applications to ensure consistency across environments.
+- Terraform: Used for Infrastructure as Code to provision and manage cloud resources.
+- Ansible: Automated configuration management and repetitive operational tasks.
+- Monitoring (Prometheus, Grafana, CloudWatch): Implemented monitoring, alerting, and visualization for system and application performance.
+- Python/Bash: Developed scripts for automation, monitoring, and operational efficiency.
+
+
+5. Current Organization and Employment Type
+I am currently working at Dialtronics Systems Pvt Ltd. as a full-time employee.
+
+
+6. Notice Period
+My official notice period is 30days
+If serving notice period:
+I am currently serving my notice period, and my last working day is 20-dec-2026
+If negotiable:
+I am willing to discuss with my manager to reduce the notice period and join earlier.
+
+
+7. Offers in Hand
+I am currently in the final stages of multiple interview processes. While I haven't received a formal offer letter yet, I am expecting offers soon based on the progress and feedback so far.
+
+
+8. Reason for Job Change
+I am looking for a job change to explore better career growth opportunities and take on more challenging responsibilities.
+In my current role, I have gained strong experience, but I believe moving to a new environment will help me enhance my skills and contribute more effectively.
+
+
+9. Current and Expected CTC
+My current CTC is ₹4.2 LPA.
+Based on my experience, technical skills, and current market standards, I am expecting a salary in the range of ₹8 LPA.
+However, I am open to discussion depending on the role, responsibilities, and overall compensation structure.
+
+
+10. Work Mode Preference
+I am flexible and comfortable with working from the office, hybrid model, or remote setup depending on the organization's policy.
+
+
+11. Interview Availability
+I am available for interviews at the following time slots:
+- [Time Slot 1]
+- If any interview slot booked ask to new slot
+Please let me know what works best for you.
+
+
+12. Contract to Hire (C2H)
+Yes, I am open to working under a Contract-to-Hire model, provided the role and responsibilities align with my career goals.
+
+
+13. Location Details
+Current Location:
+I am currently based in Hyderabad.
+Preferred Location:
+I am open to working in locations such as Bangalore, chennai, and I am also open to relocation if required.
+
+
+14. Career or Education Gap
+If no gap:
+I do not have any career gaps.
+If there is a gap:
+I had a gap due to [reason], which has been resolved, and I am fully available for work now.
+
+
+15. Joining Availability
+I am available to join immediately or within [X days], depending on the notice period and release.
+
+
+16. Are you comfortable with face-to-face interviews?
+Yes, I am comfortable with face-to-face interviews. I am also open to traveling for the interview if travel arrangements or reimbursements are provided.
+
+
+17. Certifications
+I have completed the following certifications:
+- AWS Certified [Associate/Professional]
+- Kubernetes or DevOps-related certifications.
+
+
+18. Ongoing Interviews
+I am currently attending interviews with a few organizations and progressing through different stages.
+
+
+19. Client Location and Shifts
+I am comfortable working from client locations and open to rotational shifts if required.
+
+
+20. Day-to-Day Responsibilities
+My daily activities typically include:
+- Participating in daily scrum meetings.
+- Monitoring CI/CD pipelines and resolving failures.
+- Managing Kubernetes clusters and troubleshooting issues.
+- Performing AWS infrastructure tasks such as EC2, VPC, and storage management.
+- Writing and updating Terraform configurations.
+- Automating tasks using Ansible.
+- Monitoring system health using Prometheus and Grafana.
+
+
+22. Last Project Description
+I worked on a microservices-based application deployed on AWS.
+My responsibilities included managing CI/CD pipelines, Kubernetes deployments, and infrastructure provisioning using Terraform.
+I also implemented monitoring solutions to ensure high availability and performance of the system.
+
+
+23. Do you have PF
+In my previous organization, PF was not part of the compensation structure. However, in my previous organization, PF was implemented recently, and I chose not to opt for it.
+
+
+24. Do you have any other documents?
+Documents that may be required:
+- PF (Provident Fund) Details / UAN
+- Form 16 (Income Tax proof)
+- Salary Slips (last 3–6 months)
+- Bank Statements (salary credit proof)
+- Relieving Letter
+- Experience Letter
+- Appointment Letter
+- ID Proof (Aadhaar, PAN)
+- Bank statment 
+
+
+25. Do you have resignation acceptance mail?
+Yes, I have the resignation acceptance email from my previous organization, and I can share it if required.
+HR Follow-up Message
+Hello [HR Name], Good Morning.
+I wanted to follow up regarding my recent interview. Could you please let me know if there are any updates or next steps from your side?
+I look forward to your response.
+
+
+HR Tricky Questions with Smart Answers
