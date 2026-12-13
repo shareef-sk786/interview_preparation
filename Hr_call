@@ -1,0 +1,160 @@
+
+self introduction
+
+Hi My self Nagoor shareef shaik, i have been working at Dialtroncs systems Pvt LTd, for the last 4 years as a Devops engineer.
+During this time i have dedicated my self to optimizing and automating the software deployment process using like AWS Services and open source Devops tools.
+over the past 4 years i have had the opportunity to work on various projects where I showcased my skill in managing and configuring infrastructure using devops tools and aws cloud services.
+I have also experience in containerizing applications using Docker, managing multiple containers using Kubernetes Orchestration.
+Apart from that i hands-on experience with Ansible and Terraform for configuration management and cloud automation.
+I have worked with several Aws Cloud Services such as Ec2, IAM, VPC, S3, RDS, EKS, Route53 and other resources.
+Additionally i have experience in shell scripting and python scripting for automation task in Linux environment.
+I have monitered resources in AWS using  Cloud watch Prometheus, Grafana. 
+I have successfully implemented ci/cd pipelines using Jenkins, where i integrated with Git SonarQube, Maven, Nexus, Docker, Kubernetes.
+---------------------------------------------
+=============================================
+- Good morning, and thank you for giving me this opportunity to introduce myself.
+
+1. My name is Shareef Shaik. I am a DevOps Engineer with nearly four years of experience in DevOps and AWS Cloud technologies, primarily focusing on cloud infrastructure management, CI/CD automation, containerization, Kubernetes orchestration, and deployment automation.
+
+2. Currently, I am working with Dialtronics Systems Pvt. Ltd., Hyderabad, where I started my career as a Junior DevOps Engineer and progressed into the role of DevOps Engineer based on my experience and responsibilities.
+
+3. Coming to my technical expertise, I have hands-on experience with AWS services such as EC2, VPC, IAM, S3, RDS, EKS, ECR, Elastic Load Balancer, Route 53 and CloudWatch.
+
+4. For infrastructure provisioning and automation, I primarily work with Terraform. I use Terraform to provision and manage AWS resources and maintain infrastructure configurations in a version-controlled manner.
+
+5. I also have experience with Docker for containerizing applications and Kubernetes, particularly Amazon EKS, for managing containerized workloads. My Kubernetes responsibilities include managing pods, deployments, services, namespaces, ConfigMaps, resource quotas, RBAC permissions, persistent volumes and Horizontal Pod Autoscaler.
+
+6. Coming to my CI/CD experience, I have worked extensively with Jenkins to automate application build, testing and deployment processes. I have also integrated SonarQube into Jenkins pipelines to perform code quality analysis before application releases.
+
+7. In addition, I work with Helm for managing Kubernetes application configurations and Argo CD for implementing GitOps-based deployment workflows. I have also worked with Ansible for configuration management and automating application deployments.
+
+8. For monitoring and observability, I use Prometheus and Grafana to monitor infrastructure and application health, analyze resource utilization and identify potential issues. I also work with Linux administration and shell scripting to automate repetitive operational activities.
+
+9. Coming to my project experience, I have worked on two major projects in my current organization.
+
+10. My first project was IPPBX+ HA, which is a High Availability Intercom System. In this project, I worked as a Junior DevOps Engineer. My major responsibilities included developing and maintaining Jenkins CI/CD pipelines, provisioning AWS infrastructure using Terraform, configuring application servers using Ansible, integrating SonarQube for code quality checks, and setting up monitoring dashboards using Prometheus and Grafana.
+
+11. I was also involved in managing Git repositories, handling application deployments on Tomcat and Nginx servers, and supporting release activities. Through CI/CD automation, we were able to reduce the overall deployment time by approximately 40%.
+
+12. Currently, I am working on an AVC System, which is an Audio/Video Calling and Canteen Management Platform. In this project, my primary responsibility is managing the cloud infrastructure and containerized microservices running on Amazon EKS.
+
+13. I am involved in provisioning EKS clusters using Terraform, managing Docker images, deploying microservices using Helm charts, and managing application releases through Argo CD.
+
+14. I also handle Kubernetes workload management, deployment rollouts, autoscaling configurations, namespace management, RBAC permissions and troubleshooting of pod and application-related issues.
+
+15. Apart from deployment activities, I continuously monitor cluster and application health using Prometheus and Grafana and coordinate with development and testing teams to ensure smooth and reliable application releases.
+
+16. One of my key achievements in this project was optimizing the EKS cluster provisioning process using Terraform, which helped reduce provisioning time by approximately 60%.
+
+17. Overall, my experience has given me good exposure to the complete DevOps lifecycle, starting from infrastructure provisioning and application build automation to containerization, deployment, monitoring and troubleshooting.
+
+18. I consider myself a responsible and proactive team member who focuses on automation, operational reliability and continuous improvement. I am also interested in expanding my technical knowledge and taking ownership of challenging DevOps responsibilities.
+
+That's a brief overview of my professional experience and technical background. Thank you.
+
+
+Day to Day activities:
+======================
+1. In my current project, my day-to-day activities mainly revolve around managing AWS cloud infrastructure, Kubernetes operations, CI/CD automation, application deployments, monitoring and production support.
+
+2. I usually start my day by reviewing emails, checking team communications and attending the daily stand-up meeting. During the meeting, we discuss the previous day's activities, current tasks, deployment plans, ongoing issues and priorities for the day.
+
+3. After that, I start with infrastructure and application health checks. I verify the health of Amazon EKS clusters, worker nodes, namespaces, pods and deployments. I also check CPU and memory utilization to ensure that the application workloads are running within the expected resource limits.
+
+4. One of my major responsibilities is managing application deployment activities. Whenever developers provide a new application build or code changes, I coordinate with them and support the deployment process. I work with Docker to build and tag container images and push them to the private container registry.
+
+5. Once the images are available, I manage Kubernetes deployment configurations using Helm charts. I use Argo CD to synchronize the configurations from Git repositories with the Kubernetes cluster and ensure that the required application version is deployed successfully.
+
+6. I also monitor deployment rollouts and validate the application status after deployment. If any deployment fails, I investigate the issue by checking pod logs, events, container status and resource utilization. Based on the root cause, I take the necessary corrective actions.
+
+7. Apart from deployment activities, I work on infrastructure provisioning and management using Terraform. Whenever new infrastructure is required or existing infrastructure needs modifications, I update the Terraform configurations, review the changes and execute the provisioning process after validation.
+
+8. On the Kubernetes side, I manage namespaces, RBAC permissions, resource quotas, services and persistent volumes. I also configure and maintain Horizontal Pod Autoscaler to ensure that application workloads scale based on resource utilization and traffic requirements.
+
+9. Monitoring is another important part of my daily activities. I use Prometheus and Grafana to monitor application performance, cluster health and infrastructure metrics. I review dashboards, analyze resource consumption and investigate alerts to identify potential issues before they affect application availability.
+
+10. I also work on operational improvements by identifying repetitive manual activities and automating them through shell scripting or infrastructure automation wherever required.
+
+11. Apart from technical activities, I regularly coordinate with development and QA teams for release planning, deployment validation and issue resolution. I also participate in troubleshooting discussions and provide technical updates to the team.
+
+12. At the end of the day, I review the completed tasks, update the ticket status, document any issues or resolutions, and communicate the progress and pending activities to the team.
+
+13. So overall, my daily activities involve maintaining infrastructure stability, ensuring smooth application deployments, improving automation and supporting the reliability and availability of the platform.
+
+============================================================
+3. Roles and responsibilities:'
+============================================================
+
+As a DevOps Engineer, I am responsible for managing and maintaining cloud infrastructure, automating application delivery, managing Kubernetes workloads, implementing monitoring solutions and ensuring smooth deployment operations.
+
+My major roles and responsibilities are as follows:
+
+**1. AWS Cloud Infrastructure Management**
+- Provision, configure and manage AWS infrastructure using Terraform.
+- Work with AWS services such as EC2, VPC, IAM, S3, RDS, EKS, ECR, ELB and Route 53.
+- Maintain infrastructure configurations and manage changes through version-controlled Terraform code.
+- Support infrastructure availability, scalability and reliability.
+
+**2. Infrastructure as Code – Terraform**
+- Develop and maintain Terraform configurations for AWS resource provisioning.
+- Automate Amazon EKS cluster creation and infrastructure setup.
+- Review infrastructure changes using Terraform plan before applying them.
+- Maintain reusable and consistent infrastructure configurations.
+- Reduce manual infrastructure provisioning efforts through automation.
+
+**3. Containerization – Docker**
+- Develop and maintain Dockerfiles for application containerization.
+- Build, tag and manage versioned Docker images.
+- Push application images to private container registries.
+- Support application teams in resolving container-related issues.
+
+**4. Kubernetes and Amazon EKS Management**
+- Deploy and manage containerized microservices on Amazon EKS.
+- Manage Kubernetes pods, deployments, services and namespaces.
+- Handle application rollout, rollout status and rollback activities.
+- Configure RBAC roles, resource quotas and access permissions.
+- Configure Horizontal Pod Autoscaler for workload scaling.
+- Manage persistent volumes for applications requiring durable storage.
+- Troubleshoot pod failures, scheduling issues and deployment-related problems.
+
+**5. CI/CD Pipeline Automation – Jenkins**
+- Develop, maintain and optimize Jenkins CI/CD pipelines.
+- Automate application build, testing and deployment stages.
+- Integrate SonarQube for code quality analysis and quality gate validation.
+- Manage build artifacts and support release management activities.
+- Troubleshoot pipeline failures and improve deployment efficiency.
+
+**6. GitOps and Application Deployment – Argo CD and Helm**
+- Develop and maintain Helm charts for Kubernetes application deployments.
+- Manage application configuration and deployment manifests through Git repositories.
+- Implement GitOps-based deployment workflows using Argo CD.
+- Monitor synchronization and application health status.
+- Handle application version updates and deployment rollbacks when required.
+
+**7. Configuration Management – Ansible**
+- Develop and maintain Ansible playbooks for server configuration and application deployment.
+- Automate repetitive configuration management activities.
+- Manage sensitive credentials using Ansible Vault.
+- Maintain consistency across application servers and environments.
+
+**8. Monitoring and Observability**
+- Configure and maintain Prometheus and Grafana monitoring solutions.
+- Monitor Kubernetes clusters, nodes, pods and application workloads.
+- Analyze CPU, memory and application performance metrics.
+- Maintain dashboards and alerts to identify potential infrastructure issues.
+- Troubleshoot performance-related issues and support application availability.
+
+**9. Linux Administration and Shell Scripting**
+- Perform Linux server administration and routine maintenance.
+- Analyze system logs and troubleshoot service-related issues.
+- Write shell scripts to automate repetitive operational tasks.
+- Schedule automated tasks using Cron.
+
+**10. Production Support and Team Collaboration**
+- Support application releases and deployment activities across environments.
+- Troubleshoot infrastructure, CI/CD and Kubernetes-related issues.
+- Coordinate with developers and QA teams for release planning and validation.
+- Participate in technical discussions and incident troubleshooting.
+- Maintain deployment documentation and provide regular status updates.
+
+My overall responsibility is to ensure reliable infrastructure, streamlined deployment processes, effective automation and smooth application delivery.
