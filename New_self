@@ -1,14 +1,19 @@
-1. Self Introduction
-Hello, my name is Nagoor shareef shaik. I have been working at Dialtronics Systems Private Limited for the last 4 years as a DevOps Engineer.
-During this time, I have dedicated myself to optimizing and automating the software deployment process using AWS cloud services and open-source DevOps tools.
-Over the past 4 years, I have had the opportunity to work on various projects where I showcased my skills in managing and configuring infrastructure using DevOps tools and AWS cloud services.
-I have successfully implemented CI/CD pipelines using Jenkins, where I integrated Git, SonarQube, Maven, Nexus, Docker, and Kubernetes.
-I also have experience in containerizing applications using Docker and managing multiple containers using Kubernetes orchestration.
-Apart from that, I have hands-on experience with Ansible and Terraform for configuration management and cloud automation.
-I have worked with several AWS services such as EC2, S3, IAM, RDS, VPC, EKS, and others.
-Additionally, I have experience in shell scripting and Python scripting for automating tasks in a Linux environment.
-I have monitored resources in AWS using Prometheus, Grafana, and CloudWatch.
-That summarizes my proffesional experience and skills so far. I am looking forward to growing my skills futhur along with the organization.
+1. Self Introduction:
+=====================
+Good Morning, and Thank you for giving this opportunity to introduce my self
+ My name is Shareef Shaik, and I have nearly four years of experience in DevOps and AWS Cloud technologies, with a strong focus on cloud infrastructure management,
+CI/CD automation, containerization, and Kubernetes orchestration.
+Currently, I am working as a DevOps Engineer at Dialtronics Systems Pvt. Ltd. in Hyderabad. I started my professional career here as a Junior DevOps Engineer and 
+progressed to the DevOps Engineer role, taking on more responsibilities and improving my technical skills.
+I have worked on multiple projects where I was responsible for managing and configuring cloud infrastructure and implementing DevOps practices.
+I have hands-on experience in building and maintaining CI/CD pipelines using Jenkins, where i integrated tools such as Git, SonarQube, Maven, Nexus, Docker, and Kubernetes.
+I also have experience in containerizing applications using Docker and managing containerized applications through Kubernetes orchestration.
+Additionally, I have worked with Ansible for configuration management and Terraform for Infrastructure as Code (IaC) and cloud infrastructure automation.
+I have hands-on experience with various AWS services, including EC2, S3, IAM, RDS, VPC, EKS, and other AWS services.
+Apart from that, I have experience in Shell scripting and Python scripting to automate routine tasks in Linux environments.
+For monitoring and performance management, I have used Prometheus, Grafana, and AWS CloudWatch to monitor infrastructure and application performance.
+That's a brief overview of my professional experience and technical skills. I am looking forward to taking on new challenges, expanding my technical knowledge, and 
+contributing to the growth of the organization.
 
 
 Day to Day activities:
