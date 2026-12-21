@@ -31,6 +31,28 @@ Additionally, I collaborate closely with our cloud team to handle various AWS ta
 and resolving VPC/subnet-related issues to ensure secure and efficient networking.
 Overall, my role is a blend of proactive monitoring, quick issue resolution, infrastructure as code (IaC), and collaboration to maintain a stable and automated environment.
 
+project Flow:
+=============
+In my CI/CD workflow, developers save their code in Git Hub. 
+We start by cloning the code and setting up Jenkins to automate the build process.
+Since the application is Java-based, we use Maven to build the code.
+
+Then, we check the code quality using SonarQube. 
+If there are errors, I report them to the development team. 
+Once the code is fixed and ready, I create a Docker image from it.
+
+Before moving ahead, I scan the Docker image using Trivy to make sure it’s secure.
+If the scan is successful, I push the image to Docker Hub for storage.
+
+For deployment, we use ArgoCD. Whenever there’s an update in the image, ArgoCD updates 
+the Kubernetes configuration files automatically. 
+we have mentioned in the Groovy script, it will update the Kubernetes pods and containers
+with the newly Tagged image.
+
+To ensure there’s no downtime during deployment, we use a role-based deployment strategy.
+This makes sure the new version runs smoothly while the old version is still active, so users don’t face any interruptions.
+
+
 
 
 2. Are you currently looking for a job change?
