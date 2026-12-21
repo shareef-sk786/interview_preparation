@@ -159,3 +159,39 @@ My major roles and responsibilities are as follows:
 - Maintain deployment documentation and provide regular status updates.
 
 My overall responsibility is to ensure reliable infrastructure, streamlined deployment processes, effective automation and smooth application delivery.
+
+
+Prjoct flow:
+============
+1. project overview:
+=================
+IPPBX+ HA is a high-availability intercom communication system. My responsibility as a Junior DevOps Engineer was to manage AWS infrastructure, build CI/CD pipelines, 
+automate deployments, and monitor application availability.
+In my previous project, IPPBX+ HA, we worked on a high-availability intercom communication system.
+
+My responsibilities mainly involved AWS infrastructure management and CI/CD automation.
+
+Developers pushed their code to Git, and Jenkins pipelines were used to automate the build and deployment process. We integrated SonarQube for code quality analysis and used Maven for building application artifacts.
+
+We used Terraform to provision AWS infrastructure such as VPC, EC2, S3, RDS, and IAM. I also worked with Ansible playbooks to deploy applications on Tomcat and Nginx servers.
+
+We stored build artifacts in S3 with versioning and cross-region replication. For monitoring, we used Prometheus and Grafana to track application and infrastructure health.
+
+Through these automation activities, we reduced deployment time by 40%.
+-------------------
+
+2. project overview:
+===================
+Currently, I am working on an AVC project, which is an Audio/Video Calling and Canteen Management Platform.
+
+It is a microservices-based application running on AWS EKS.
+
+My responsibilities include managing AWS infrastructure and Kubernetes clusters. We use Terraform to automate EKS cluster provisioning, which reduced provisioning time by 60%.
+
+We use Docker to containerize application services and push versioned images to Amazon ECR. We use Helm charts to manage Kubernetes configurations and Argo CD for GitOps-based deployments.
+
+On the Kubernetes side, I manage deployments, services, namespaces, RBAC, resource quotas, and HPA for application scaling.
+
+For monitoring, we use Prometheus and Grafana to track cluster and application health.
+
+My main responsibility is to ensure smooth deployments, maintain application availability, and troubleshoot infrastructure and Kubernetes-related issues.
