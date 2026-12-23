@@ -1,14 +1,16 @@
 Self-Introduction:
 ==================
- Hi, I’m Nagoor Shareef SK, and I have around 3 years of experience in the IT industry with a core focus on DevOps engineering. My experience includs implementing CI/CD pipelines, 
- automating infrastructure using Terraform and Ansible, and managing containerized applications using Docker and Kubernetes.
+Hello, my name is Nagoor Shareef Shaik. I have been working at Dialtronics systems Private Limited for the last 3.7 years as a DevOps Engineer.
+During this time, I have dedicated myself to optimizing and automating the software deployment process using AWS cloud services and open-source DevOps tools.
+Over the past 4 years, I have had the opportunity to work on various projects where I showcased my skills in managing and configuring infrastructure using DevOps tools and AWS cloud services.
+I have successfully implemented CI/CD pipelines using Jenkins, where I integrated Git, SonarQube, Maven, Nexus, Docker, and Kubernetes.
+I also have experience in containerizing applications using Docker and managing multiple containers using Kubernetes orchestration.
+Apart from that, I have hands-on experience with Ansible and Terraform for configuration management and cloud automation.
+I have worked with several AWS services such as EC2, S3, IAM, RDS, VPC, EKS, and others.
+Additionally, I have experience in shell scripting and Python scripting for automating tasks in a Linux environment.
+I have monitored resources in AWS using Prometheus, Grafana, and CloudWatch.
+That summarizes my professional experience and skills so far. I am now looking forward to enhance my skills further along with the organization.
 
-I have been working at Dialtronics Systems Pvt Ltd for over 3 years as part of the central DevOps team, supporting multiple microservices-based applications hosted on hybrid infrastructure, 
-including AWS, VMware, and physical servers.I am currently handling two projects simultaneously, one of them IPPBX+ HA (Private Branch Exchange with High Availability), 
-second one AVC (Audio Call, Video Call, and Canteen Management System for Jail Prisoners),Since June 2023, I have been actively enhancing my DevOps skill set, particularly in GitHub Actions,
-container orchestration, and cloud-native deployments.
-
-I’m currently looking for a stable opportunity where I can apply my DevOps skills in a hands-on role and contribute to improving the reliability and scalability of systems.
 
 In my day-to-day activities:
 ==================================
