@@ -1,31 +1,25 @@
-Step 1: Greeting and name
 Thank you for giving this oppertunity to intoduce my self, 
+
 Hi Good morning My name is Nagoor shareef 
 
-
-Step 2: Experience summary
 I am currently working as Devops engineer at Dialtronics systems pvt ltd., located in hyderabad. 
+
 I have 3.7 years of experience in automating CI/CD pipelines and managing AWS cloud infrastructure. 
+
 I joined the organization as a Junior DevOps Engineer in June 2023 and gradually progressed to the role of DevOps Engineer.
 
-
-Step 3: Core skills
 During this time, I have worked extensively with Git, AWS, Terraform, Jenkins, Argo CD, Docker, Kubernetes, and Ansible for end-to-end build and deployment automation. 
+
 I have also used Prometheus and Grafana for monitoring system performance.
 
+Currently I'm working on an audio/video calling and canteen management platform. I have implemented GitOps-based deployments using Argo CD. I used Git for source code management and continuous integration and delivery. I have used Jenkins for CI/CD, Terraform and Ansible for configuration management and 
+automation.
 
-Step 4: Current project
+For containerization and orchestration tools, I have used Docker and Kubernetes. I have also integrated SonarQube for code quality checks and used Prometheus and Grafana for monitoring system performance.
 
-Currently I'm working on an audio/video calling and canteen management platform. I run microservices on EKS, package them with Helm and deploy them through Argo CD using GitOps. I've also configured autoscaling, 
+I also have hands-on experience with AWS services like EC2, S3, ELB, IAM, and EKS.
 
-
-Step 5: Previous project
-
-Step 6: Achievements
-
-Step 7: Closing
-
-
+I am passionate about streamlining release processes, improving deployment efficiency, and ensuring smooth operations across environments.
 
 
 
