@@ -1,14 +1,16 @@
-Thank you for giving this oppertunity to intoduce my self, 
+
+Thank you for giving this opportunity to introduce my self, 
 
 Hi Good morning My name is Nagoor shareef 
 
-I am currently working as Devops engineer at Dialtronics systems pvt ltd., located in hyderabad. 
+I am currently working as Devops engineer at Dialtronics systems pvt ltd., located in Hyderabad. 
 
 I have 3.7 years of experience in automating CI/CD pipelines and managing AWS cloud infrastructure. 
 
 I joined the organization as a Junior DevOps Engineer in June 2023 and gradually progressed to the role of DevOps Engineer.
 
-During this time, I have worked extensively with Git, AWS, Terraform, Jenkins, Argo CD, Docker, Kubernetes, and Ansible for end-to-end build and deployment automation, 
+During this time, I have worked extensively with Git, AWS, Terraform, Jenkins, Argo CD, Docker, Kubernetes, and Ansible for end-to-end build and deployment automation. 
+
 I have also used Prometheus and Grafana for monitoring system performance.
 
 Currently I'm working on an audio/video calling and canteen management platform. I have implemented GitOps-based deployments using Argo CD. I used Git for source code management and continuous integration and delivery. I have used Jenkins for CI/CD, Terraform and Ansible for configuration management and 
@@ -21,8 +23,8 @@ I also have hands-on experience with AWS services like EC2, S3, ELB, IAM, and EK
 I am passionate about streamlining release processes, improving deployment efficiency, and ensuring smooth operations across environments.
 
 
-Complete CI/CD and GitOps Project Workflow:
-==========================================
+
+Complete CI/CD and GitOps Workflow
 
 Sure! In my project, we implemented a complete CI/CD and GitOps workflow using GitHub, Jenkins, Maven, SonarQube, Docker, Argo CD, and Kubernetes.
 
@@ -43,4 +45,3 @@ Sure! In my project, we implemented a complete CI/CD and GitOps workflow using G
 - It also provides easy rollback. We can simply revert the manifest file to a previous version, and Argo CD handles the rest.
 
 - This setup helps improve CI/CD automation, deployment efficiency, code quality, and application availability across different environments.
-
