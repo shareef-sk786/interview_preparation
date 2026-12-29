@@ -1,15 +1,50 @@
 Self-Introduction:
 ==================
-Hello, my name is Nagoor Shareef Shaik. I have been working at Dialtronics systems Private Limited for the last 3.7 years as a DevOps Engineer.
-During this time, I have dedicated myself to optimizing and automating the software deployment process using AWS cloud services and open-source DevOps tools.
-Over the past 4 years, I have had the opportunity to work on various projects where I showcased my skills in managing and configuring infrastructure using DevOps tools and AWS cloud services.
-I have successfully implemented CI/CD pipelines using Jenkins, where I integrated Git, SonarQube, Maven, Nexus, Docker, and Kubernetes.
-I also have experience in containerizing applications using Docker and managing multiple containers using Kubernetes orchestration.
-Apart from that, I have hands-on experience with Ansible and Terraform for configuration management and cloud automation.
-I have worked with several AWS services such as EC2, S3, IAM, RDS, VPC, EKS, and others.
-Additionally, I have experience in shell scripting and Python scripting for automating tasks in a Linux environment.
-I have monitored resources in AWS using Prometheus, Grafana, and CloudWatch.
-That summarizes my professional experience and skills so far. I am now looking forward to enhance my skills further along with the organization.
+
+Thank you for giving this opportunity to introduce my self, 
+
+Hi Good morning My name is Nagoor shareef 
+
+I am currently working as Devops engineer at Dialtronics systems pvt ltd., located in Hyderabad. I have 3.7 years of experience in automating CI/CD pipelines and managing AWS cloud infrastructure. 
+
+I joined the organization as a Junior DevOps Engineer in June 2023 and gradually progressed to the role of DevOps Engineer.
+
+During this time, I have worked extensively with Git, AWS, Terraform, Jenkins, Argo CD, Docker, Kubernetes, and Ansible for end-to-end build and deployment automation. 
+
+I have also used Prometheus and Grafana for monitoring system performance.
+
+Currently I'm working on an audio/video calling and canteen management platform. I have implemented GitOps-based deployments using Argo CD. I used Git for source code
+management and continuous integration and delivery. I have used Jenkins for CI/CD, Terraform and Ansible for configuration management and automation.
+
+For containerization and orchestration tools, I have used Docker and Kubernetes. I have also integrated SonarQube for code quality checks and used Prometheus and Grafana for monitoring system performance.
+
+I also have hands-on experience with AWS services like EC2, S3, ELB, IAM, RDS, and EKS.
+
+I am passionate about streamlining release processes, improving deployment efficiency, and ensuring smooth operations across environments.
+
+
+
+Complete CI/CD and GitOps project Workflow:
+
+Sure! In my project, we implemented a complete CI/CD and GitOps workflow using GitHub, Jenkins, Maven, SonarQube, Docker, Argo CD, and Kubernetes.
+
+- The process starts when developers push their code to GitHub. This triggers the Jenkins pipeline automatically through a webhook.
+
+- Inside Jenkins, the first stage is the build stage, where the code is compiled using Maven and unit tests are run to verify the functionality.
+
+- Next, the SonarQube stage performs static code analysis to check for code quality and vulnerabilities. Once the code passes all quality gates, Jenkins builds a Docker image for the application, tags it with the build number or commit ID, and pushes it to Docker Hub.
+
+- After pushing the image, Jenkins updates the Kubernetes deployment manifest in a separate Git repository. This is our GitOps repository. It changes the image tag to the newly built version and commits the changes back to GitHub.
+
+- Now Argo CD continuously watches the GitOps repository. When it detects the new commit, it automatically syncs the updated manifests to our Kubernetes cluster.
+
+- Kubernetes then pulls the new Docker image and performs a rolling update, ensuring zero downtime.
+
+- This setup gives us a fully automated CI/CD pipeline, where every change is version-controlled, tested, containerized, and deployed to production automatically.
+
+- It also provides easy rollback. We can simply revert the manifest file to a previous version, and Argo CD handles the rest.
+
+- This setup helps improve CI/CD automation, deployment efficiency, code quality, and application availability across different environments.
 
 
 In my day-to-day activities:
