@@ -11,8 +11,8 @@ During this time, I have worked extensively with Git, AWS, Terraform, Jenkins, A
 
 I have also used Prometheus and Grafana for monitoring system performance.
 
-Currently I'm working on an audio/video calling and canteen management platform. I have implemented GitOps-based deployments using Argo CD. I used Git for source code management and continuous integration and delivery. I have used Jenkins for CI/CD, Terraform and Ansible for configuration management and 
-automation.
+Currently I'm working on an audio/video calling and canteen management platform. I have implemented GitOps-based deployments using Argo CD. I used Git for source code
+management and continuous integration and delivery. I have used Jenkins for CI/CD, Terraform and Ansible for configuration management and automation.
 
 For containerization and orchestration tools, I have used Docker and Kubernetes. I have also integrated SonarQube for code quality checks and used Prometheus and Grafana for monitoring system performance.
 
